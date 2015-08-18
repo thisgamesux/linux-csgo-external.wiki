@@ -7,7 +7,7 @@ Welcome to the linux-csgo-external wiki!
 `cmake`  
 `make`
 
-If you have an error related to `include bits/c++config.h`, install this :
+If you have an error related to `include bits/c++config.h`, install this :  
 `sudo apt-get install gcc-4.9-multilib g++-4.9-multilib`  
 and rerun  
 `make`  
