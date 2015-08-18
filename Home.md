@@ -15,5 +15,5 @@ and rerun
 `sudo ./csgo_external`  
 launch CS-GO (can be launched before, it works too)
 
-You now have wall-gack during games, blue are your teammates, red ear ennemies
+You now have wall-hack during games, blue are your teammates, red are ennemies
 You have to relaunch the hack if you exit CS-GO.
