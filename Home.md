@@ -4,7 +4,7 @@ Welcome to the linux-csgo-external wiki!
 
 `git clone https://github.com/thisgamesux/linux-csgo-external/`  
 `cd linux-csgo-external/`  
-`cmake`  
+`cmake .`  
 `make`
 
 If you have an error related to `include bits/c++config.h`, install this :  
