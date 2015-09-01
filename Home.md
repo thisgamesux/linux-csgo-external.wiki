@@ -1,16 +1,11 @@
 Welcome to the linux-csgo-external wiki!
 
-### Small tutorial (tested under Ubuntu 15.04)
-
+### small tutorial (tested under Ubuntu 15.04)
+`sudo apt-get install cmake build-essentialgcc--multilib g++--multilib`  
 `git clone https://github.com/thisgamesux/linux-csgo-external/`  
 `cd linux-csgo-external/`  
 `cmake .`  
-`make`
-
-If you have an error related to `include bits/c++config.h`, install this :  
-`sudo apt-get install gcc-4.9-multilib g++-4.9-multilib`  
-and rerun  
-`make`  
+`make` 
 
 `sudo ./csgo_external`  
 launch CS-GO (can be launched before, it works too)
