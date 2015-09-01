@@ -1,7 +1,7 @@
 Welcome to the linux-csgo-external wiki!
 
 ### small tutorial (tested under Ubuntu 15.04)
-`sudo apt-get install cmake build-essentialgcc--multilib g++--multilib`  
+`sudo apt-get install cmake build-essential gcc--multilib g++--multilib`  
 `git clone https://github.com/thisgamesux/linux-csgo-external/`  
 `cd linux-csgo-external/`  
 `cmake .`  
