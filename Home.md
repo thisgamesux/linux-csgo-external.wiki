@@ -1,7 +1,7 @@
 Welcome to the linux-csgo-external wiki!
 
-### small tutorial (tested under Ubuntu 15.04)
-`sudo apt-get install cmake build-essential gcc-multilib g++-multilib`  
+### Small Tutorial
+`sudo apt-get install cmake build-essential gcc-multilib g++-multilib git`  
 `git clone https://github.com/thisgamesux/linux-csgo-external/`  
 `cd linux-csgo-external/`  
 `cmake .`  
@@ -12,3 +12,18 @@ launch CS-GO (can be launched before, it works too)
 
 You now have wall-hack during games, blue are your CT's, red are Terro's  
 You have to relaunch the hack if you exit CS-GO.
+This will highlight all weapons and players on the map.
+
+Known Working Operating Systems:
+* Xubuntu
+* Ubuntu 14
+* Ubuntu 15
+
+**Has This Been Noticed By VAC: No** (As of 9/22/2015)
+
+### Tips:
+* You can still get banned by over watch use with cation.
+* Try to make it not obvious, the more people that use this the faster a VAC ban may be dropped on us!
+* The more you add to this wiki the better this becomes, so help out the community!
+
+### NOTICE: Using this makes YOU a script kiddie, have fun with the code and see what else you can do. Linux is open and should be fun so screw around a learn a bit.
