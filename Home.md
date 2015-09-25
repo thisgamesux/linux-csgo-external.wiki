@@ -18,8 +18,9 @@ Known Working Operating Systems:
 * Xubuntu
 * Ubuntu 14
 * Ubuntu 15
-
-**Has This Been Noticed By VAC: No** (As of 9/22/2015)
+Known Non-Working Operating Systems:
+* Elementary OS 
+**Has This Been Noticed By VAC: No** (As of 9/25/2015)
 
 ### Tips:
 * You can still get banned by over watch use with cation.
