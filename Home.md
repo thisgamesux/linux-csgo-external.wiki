@@ -18,8 +18,10 @@ Known Working Operating Systems:
 * Xubuntu
 * Ubuntu 14
 * Ubuntu 15
+
 Known Non-Working Operating Systems:
 * Elementary OS 
+
 **Has This Been Noticed By VAC: No** (As of 9/25/2015)
 
 ### Tips:
