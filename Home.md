@@ -30,4 +30,5 @@ Known Non-Working Operating Systems:
 * The more you add to this wiki the better this becomes, so help out the community!
 
 ### NOTICE: 
-Using this makes **you** a script kiddie. Have fun with the code and see what else you can do. Linux is open and should be fun. So screw around and learn a bit!
+Using this makes **you** a script kiddie. Have fun with the code and see what else you can do. Linux is open and should be fun. So screw around and learn a bit! ;)
+![hacker_pic](http://s3.amazonaws.com/digitaltrends-uploads-prod/2014/10/hacker-keyboard.jpg)
