@@ -29,4 +29,4 @@ Known Non-Working Operating Systems:
 * Try to make it not obvious, the more people that use this the faster a VAC ban may be dropped on us!
 * The more you add to this wiki the better this becomes, so help out the community!
 
-### NOTICE: Using this makes YOU a script kiddie, have fun with the code and see what else you can do. Linux is open and should be fun so screw around a learn a bit.
+### NOTICE: Using this makes **you** a script kiddie. Have fun with the code and see what else you can do. Linux is open and should be fun. So screw around and learn a bit!
