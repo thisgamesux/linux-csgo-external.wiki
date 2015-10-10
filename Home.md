@@ -1,5 +1,11 @@
 Welcome to the linux-csgo-external wiki!
 
+### About
+Linux x86 cheat for x86 and x64 linux systems (compiled + tested on Xubuntu)
+![hackin](http://i.imgur.com/fiKLjnQ.jpg)
+
+Credits again, to BotoX and buFFy for putting up with my shit
+
 ### Small Tutorial
 `sudo apt-get install cmake build-essential gcc-multilib g++-multilib git`  
 `git clone https://github.com/thisgamesux/linux-csgo-external/`  
