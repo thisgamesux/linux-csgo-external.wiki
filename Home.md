@@ -1,4 +1,4 @@
-Welcome to the linux-csgo-external wiki!
+_Welcome to the linux-csgo-external wiki!_
 ===================
 ### About
 Linux x86 cheat for x86 and x64 linux systems (compiled + tested on Xubuntu)
