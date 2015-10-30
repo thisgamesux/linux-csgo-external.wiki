@@ -24,9 +24,10 @@ Known Working Operating Systems:
 * Ubuntu 15
 * Debian 7
 * Debian 8
+* Elementary OS _(Works, but you have to open it while the game is running instead of before to get it to work.)_
 
 Known Non-Working Operating Systems:
-* Elementary OS 
+* Windows - lol
 
 **Has This Been Noticed By VAC: No** (As of 9/25/2015)
 
